@@ -1,6 +1,6 @@
 from flask import Flask, request, jsonify
 from flask_cors import CORS
-from knn_risk_predictor import MedicationRiskPredictor
+import knn_risk_predictor  # ← Changed this line
 import os
 
 app = Flask(__name__)
@@ -8,7 +8,7 @@ CORS(app)
 
 # Initialize and train model on startup
 print("Loading K-NN model...")
-predictor = MedicationRiskPredictor()
+predictor = knn_risk_predictor.MedicationRiskPredictor()  # ← Changed this line
 predictor.train('knn_training_dataset.csv')
 print("Model ready!")
 

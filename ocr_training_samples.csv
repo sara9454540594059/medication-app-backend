@@ -1,0 +1,16 @@
+scanned_text_sample,extracted_drug_name,extracted_strength,drug_class_identified
+IBUPROFEN 400mg Tablets\nActive ingredient: Ibuprofen 400mg\nFor relief of pain,Ibuprofen,400mg,NSAID
+Paracetamol 500mg Tablets\nContains: Paracetamol 500mg\nDosage: 1-2 tablets every 4-6 hours,Paracetamol,500mg,Analgesic
+ASPIRIN 75mg Gastro-Resistant\nActive: Acetylsalicylic acid 75mg\nAntiplatelet agent,Aspirin,75mg,NSAID
+Omeprazole 20mg Capsules\nActive ingredient: Omeprazole 20mg\nProton pump inhibitor,Omeprazole,20mg,PPI
+Ramipril 5mg Tablets\nContains: Ramipril 5mg\nACE Inhibitor for high blood pressure,Ramipril,5mg,ACE_Inhibitor
+Metformin 500mg Tablets\nActive: Metformin hydrochloride 500mg\nFor type 2 diabetes,Metformin,500mg,Biguanide
+Atorvastatin 20mg Tablets\nContains: Atorvastatin calcium 20mg\nLowers cholesterol,Atorvastatin,20mg,Statin
+Sertraline 50mg Tablets\nActive ingredient: Sertraline HCl 50mg\nAntidepressant SSRI,Sertraline,50mg,SSRI
+Warfarin 3mg Tablets\nContains: Warfarin sodium 3mg\nAnticoagulant - take as directed,Warfarin,3mg,Anticoagulant
+Amlodipine 5mg Tablets\nActive: Amlodipine besilate 5mg\nCalcium channel blocker,Amlodipine,5mg,CCB
+"Co-codamol 30/500 Tablets\nContains: Codeine phosphate 30mg, Paracetamol 500mg",Co-codamol,30/500mg,Opioid_Combo
+Salbutamol Inhaler 100mcg\nActive: Salbutamol sulfate 100mcg per dose\nReliever inhaler,Salbutamol,100mcg,SABA
+Prednisolone 5mg Tablets\nActive: Prednisolone 5mg\nCorticosteroid,Prednisolone,5mg,Corticosteroid
+Lansoprazole 30mg Capsules\nContains: Lansoprazole 30mg\nReduces stomach acid,Lansoprazole,30mg,PPI
+Bisoprolol 2.5mg Tablets\nActive ingredient: Bisoprolol fumarate 2.5mg\nBeta-blocker,Bisoprolol,2.5mg,Beta_Blocker

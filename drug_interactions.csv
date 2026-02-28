@@ -1,0 +1,23 @@
+drug_1,drug_2,interaction_severity,clinical_significance,recommendation
+Warfarin,Aspirin,High,Major bleeding risk - both thin blood,Consult GP before combining
+Warfarin,Ibuprofen,High,GI bleeding risk - NSAID + anticoagulant,Consult GP before combining
+Warfarin,Naproxen,High,Increased bleeding risk,Consult GP before combining
+Aspirin,Ibuprofen,Moderate,Reduces aspirin's cardioprotective effect,Monitor closely; GP review recommended
+Lisinopril,Ibuprofen,Moderate,NSAIDs reduce ACE inhibitor effectiveness; kidney risk,Monitor closely; GP review recommended
+Ramipril,Naproxen,Moderate,Reduced BP control; increased kidney damage risk,Monitor closely; GP review recommended
+Metformin,Alcohol,High,Lactic acidosis risk; avoid heavy alcohol,Consult GP before combining
+Citalopram,Tramadol,High,"Serotonin syndrome risk - confusion, rapid heart rate",Consult GP before combining
+Sertraline,Tramadol,High,Serotonin syndrome risk,Consult GP before combining
+Simvastatin,Clarithromycin,High,Muscle breakdown (rhabdomyolysis) risk,Consult GP before combining
+Atorvastatin,Clarithromycin,Moderate,Increased statin levels; muscle pain risk,Monitor closely; GP review recommended
+Warfarin,Clarithromycin,High,Antibiotic increases warfarin effect; bleeding risk,Consult GP before combining
+Rivaroxaban,Aspirin,Moderate,Increased bleeding risk - use with caution,Monitor closely; GP review recommended
+Apixaban,Ibuprofen,Moderate,Bleeding risk increases,Monitor closely; GP review recommended
+Prednisolone,Ibuprofen,High,Severe GI bleeding and ulcer risk,Consult GP before combining
+Prednisolone,Aspirin,High,GI bleeding risk,Consult GP before combining
+Amoxicillin,Warfarin,Moderate,Antibiotic may increase bleeding risk,Monitor closely; GP review recommended
+Metformin,Ramipril,Low,Monitor kidney function together,Monitor closely; GP review recommended
+Amlodipine,Simvastatin,Moderate,Increased statin levels; max simvastatin 20mg,Monitor closely; GP review recommended
+Bisoprolol,Salbutamol,Moderate,Beta-blocker may reduce inhaler effectiveness,Monitor closely; GP review recommended
+Levothyroxine,Omeprazole,Moderate,PPI may reduce thyroid hormone absorption,Monitor closely; GP review recommended
+Levothyroxine,Calcium,Moderate,Take 4 hours apart - calcium blocks absorption,Monitor closely; GP review recommended

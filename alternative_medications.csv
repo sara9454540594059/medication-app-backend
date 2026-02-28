@@ -1,0 +1,16 @@
+high_risk_medication,risk_context,safer_alternative,reason_safer,consult_gp_required
+Ibuprofen,Kidney disease present,Paracetamol,No kidney toxicity; no GI bleeding risk,No
+Ibuprofen,Taking anticoagulants,Paracetamol,Doesn't increase bleeding like NSAIDs,Yes
+Naproxen,Kidney disease + age >70,Paracetamol,Safer in kidney disease; less GI bleeding,Yes
+Diclofenac,Liver disease present,Paracetamol,No hepatotoxicity like NSAIDs,Yes
+Aspirin,Taking anticoagulants,Paracetamol (for pain),No antiplatelet effect to compound anticoagulation,Yes
+Warfarin,Taking NSAIDs,Apixaban,Lower drug interaction profile than warfarin,Yes
+Warfarin,Taking antibiotics,Rivaroxaban,Fixed dose; no INR monitoring needed,Yes
+Simvastatin,Taking clarithromycin,Atorvastatin 20mg,Lower interaction with macrolide antibiotics,Yes
+Citalopram,Taking tramadol,Sertraline,Lower serotonin syndrome risk than citalopram,Yes
+Tramadol,Taking SSRIs,Paracetamol + Codeine,No serotonin syndrome risk,Yes
+Amoxicillin,Warfarin therapy,Doxycycline,No warfarin interaction,Yes
+Prednisolone,Taking NSAIDs,Paracetamol,Lower GI bleeding risk,Yes
+Omeprazole,Kidney impairment,Famotidine,H2 blocker - safer in kidney disease,Yes
+Metformin,Age >80 years,Insulin (basal),No lactic acidosis risk in elderly,Yes
+Gliclazide,Kidney disease present,Sitagliptin,No hypoglycemia risk; safer in renal impairment,Yes

@@ -1,0 +1,42 @@
+drug_name,active_ingredient,drug_class,mechanism_simple,common_side_effects,risk_category_kidney,risk_category_liver
+Ibuprofen,Ibuprofen,NSAID,Blocks COX-1/2 enzymes that create pain-causing prostaglandins,"Stomach upset, heartburn, dizziness",Moderate,High
+Paracetamol,Paracetamol,Analgesic,Blocks pain signals in brain; reduces fever via hypothalamus,Rare: liver damage at high doses,Low,High
+Aspirin,Acetylsalicylic acid,NSAID,Blocks COX enzymes; prevents platelet clumping (blood thinning),"Stomach bleeding, heartburn, bruising",Moderate,Moderate
+Naproxen,Naproxen,NSAID,Blocks COX-1/2 enzymes; stronger anti-inflammatory than ibuprofen,"Stomach upset, headache, dizziness",High,High
+Diclofenac,Diclofenac sodium,NSAID,Blocks COX enzymes; reduces joint inflammation,"Stomach pain, heartburn, liver toxicity",High,High
+Omeprazole,Omeprazole,PPI,Stops stomach acid pumps (proton pumps) from releasing acid,"Headache, nausea, diarrhea",Low,Moderate
+Ranitidine,Ranitidine HCl,H2_Blocker,Blocks histamine receptors that trigger acid production,"Headache, dizziness, constipation",Moderate,Low
+Lansoprazole,Lansoprazole,PPI,Stops stomach acid pumps; longer-lasting than omeprazole,"Headache, diarrhea, nausea",Low,Moderate
+Esomeprazole,Esomeprazole magnesium,PPI,Stops stomach acid pumps; S-isomer of omeprazole,"Headache, diarrhea, abdominal pain",Low,Moderate
+Metformin,Metformin HCl,Biguanide,Reduces sugar release from liver; improves insulin sensitivity,"Nausea, diarrhea, metallic taste",High,Low
+Gliclazide,Gliclazide,Sulfonylurea,Stimulates pancreas to release more insulin,"Weight gain, hypoglycemia, dizziness",Moderate,Moderate
+Insulin_Glargine,Insulin glargine,Insulin,Long-acting insulin; controls blood sugar for 24 hours,"Weight gain, injection site reactions, hypoglycemia",Moderate,Low
+Sitagliptin,Sitagliptin phosphate,DPP4_Inhibitor,Blocks DPP-4 enzyme; increases hormones that lower blood sugar,"Headache, upper respiratory infection",Moderate,Low
+Amlodipine,Amlodipine besylate,CCB,Relaxes blood vessel walls by blocking calcium channels,"Ankle swelling, flushing, headache",Low,Moderate
+Lisinopril,Lisinopril,ACE_Inhibitor,Blocks ACE enzyme; widens blood vessels and lowers BP,"Dry cough, dizziness, fatigue",High,Low
+Ramipril,Ramipril,ACE_Inhibitor,Blocks ACE enzyme; protects heart and kidneys,"Dry cough, dizziness, headache",High,Low
+Bisoprolol,Bisoprolol fumarate,Beta_Blocker,Slows heart rate by blocking adrenaline receptors,"Fatigue, cold hands/feet, dizziness",Moderate,Low
+Atenolol,Atenolol,Beta_Blocker,Slows heart rate; reduces BP by blocking beta receptors,"Fatigue, cold extremities, slow heart rate",Moderate,Low
+Simvastatin,Simvastatin,Statin,Blocks HMG-CoA enzyme in liver; lowers cholesterol production,"Muscle pain, liver enzyme elevation",Low,High
+Atorvastatin,Atorvastatin calcium,Statin,Blocks HMG-CoA enzyme; more potent than simvastatin,"Muscle pain, headache, nausea",Low,High
+Rosuvastatin,Rosuvastatin calcium,Statin,Blocks HMG-CoA enzyme; strongest LDL reduction,"Muscle pain, headache, abdominal pain",Low,Moderate
+Sertraline,Sertraline HCl,SSRI,Blocks serotonin reuptake; increases mood-regulating chemical,"Nausea, insomnia, sexual dysfunction",Low,Moderate
+Citalopram,Citalopram HBr,SSRI,Blocks serotonin reuptake; treats depression and anxiety,"Nausea, dry mouth, drowsiness",Low,Moderate
+Fluoxetine,Fluoxetine HCl,SSRI,Blocks serotonin reuptake; longer half-life,"Insomnia, anxiety initially, sexual dysfunction",Low,Moderate
+Mirtazapine,Mirtazapine,TeCA,Blocks serotonin/noradrenaline reuptake; improves sleep,"Drowsiness, increased appetite, weight gain",Low,Moderate
+Warfarin,Warfarin sodium,Anticoagulant,Blocks vitamin K; stops clotting factors from forming,"Bleeding risk, bruising, hair loss",Low,High
+Rivaroxaban,Rivaroxaban,NOAC,Directly blocks Factor Xa in clotting cascade,"Bleeding risk, nausea, dizziness",High,Moderate
+Apixaban,Apixaban,NOAC,Directly blocks Factor Xa; prevents blood clots,"Bleeding risk, nausea, bruising",Moderate,Moderate
+Salbutamol,Salbutamol sulfate,SABA,Relaxes airway muscles by activating beta-2 receptors,"Tremor, palpitations, headache",Low,Low
+Beclometasone,Beclometasone dipropionate,ICS,Reduces airway inflammation by suppressing immune response,"Oral thrush, hoarse voice, cough",Low,Low
+Tiotropium,Tiotropium bromide,LAMA,Blocks muscarinic receptors; keeps airways open long-term,"Dry mouth, constipation, blurred vision",Low,Low
+Levothyroxine,Levothyroxine sodium,Thyroid_Hormone,Replaces missing thyroid hormone (T4),"Palpitations, insomnia, weight loss",Low,Low
+Carbimazole,Carbimazole,Antithyroid,Blocks thyroid hormone production when overactive,"Nausea, headache, rash",Low,Moderate
+Prednisolone,Prednisolone,Corticosteroid,Suppresses immune system; reduces inflammation,"Increased appetite, mood changes, insomnia",Moderate,Moderate
+Hydrocortisone,Hydrocortisone,Corticosteroid,Replaces cortisol; treats adrenal insufficiency,"Fluid retention, mood changes, increased BP",Moderate,Moderate
+Co-codamol,Codeine phosphate + Paracetamol,Opioid_Combo,Weak opioid + paracetamol; blocks pain signals,"Constipation, drowsiness, nausea",Moderate,High
+Tramadol,Tramadol HCl,Opioid,Opioid; binds to mu receptors in brain and spinal cord,"Dizziness, nausea, constipation, dependence risk",High,High
+Codeine,Codeine phosphate,Opioid,Opioid; converts to morphine in liver; blocks pain,"Constipation, drowsiness, nausea",Moderate,High
+Amoxicillin,Amoxicillin trihydrate,Antibiotic_Penicillin,Kills bacteria by breaking cell wall synthesis,"Diarrhea, nausea, rash",Moderate,Low
+Clarithromycin,Clarithromycin,Antibiotic_Macrolide,Stops bacterial protein production; treats infections,"Nausea, diarrhea, taste disturbance",Low,Moderate
+Doxycycline,Doxycycline hyclate,Antibiotic_Tetracycline,Stops bacterial protein production; treats acne and infections,"Nausea, photosensitivity, esophageal irritation",Low,Moderate

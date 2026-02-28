@@ -1,0 +1,13 @@
+patient_age_group,kidney_disease,liver_disease,drug_class,base_risk_score,traffic_light,recommendation
+18-40,0,0,NSAID,0.15,Green,Low risk - Safe to use as directed
+18-40,0,1,NSAID,0.35,Yellow,Moderate risk - Monitor for side effects
+18-40,1,0,NSAID,0.45,Yellow,Moderate-high risk - Consult GP before use
+41-65,0,0,NSAID,0.25,Yellow,Moderate risk - Use lowest effective dose
+41-65,0,1,NSAID,0.5,Yellow,High risk - Discuss alternatives with GP
+41-65,1,0,NSAID,0.6,Red,High risk - Safer alternatives available
+66-80,0,0,NSAID,0.4,Yellow,Moderate risk - Short-term use only
+66-80,0,1,NSAID,0.65,Red,High risk - GP review essential
+66-80,1,0,NSAID,0.75,Red,High risk - Avoid if possible
+80+,0,0,NSAID,0.55,Red,High risk - Significant concern
+80+,0,1,NSAID,0.8,Red,Very high risk - Do not use without GP approval
+80+,1,0,NSAID,0.85,Red,Very high risk - Alternative strongly recommended
